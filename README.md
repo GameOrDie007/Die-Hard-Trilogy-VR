@@ -16,7 +16,10 @@ race bombs across New York from behind the wheel. No headset? All three play on 
 
 ## Install
 
-Download `Die-Hard-Trilogy-VR-1.0-PCVR.zip` from the [latest release](https://github.com/GameOrDie007/Die-Hard-Trilogy-VR/releases/latest),
+**The easy way:** download **[Die Hard Trilogy VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/Die.Hard.Trilogy.VR.Installer.exe)**,
+double-click it and press **INSTALL**.
+
+Or by hand: download `Die-Hard-Trilogy-VR-1.0-PCVR.zip` from the [latest release](https://github.com/GameOrDie007/Die-Hard-Trilogy-VR/releases/latest),
 unzip it, and double-click `Setup.bat`. Setup installs the game for you (no administrator) and looks for your disc in the
 CD drive and the usual places: your Desktop, Documents and Downloads (OneDrive too), your Games folder and the top of each
 drive. If it does not find it, drag the disc image onto the window. It makes a desktop shortcut and, if you want, a Steam
